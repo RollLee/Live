@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>云闪付AI版生活助手v3</title>
+    <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
+    <script type="module" crossorigin src="./assets/index-CzQIAP71.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DM0pXjgJ.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // GitHub Pages SPA redirect: 404.html -> index.html with correct path
+      // This script runs BEFORE React to fix the URL for client-side routing
+      (function() {
+        var path = window.location.pathname.replace(/^\/Live\/404\.html$/, '/Live/');
+        var search = window.location.search || '';
+        var hash = window.location.hash || '';
+        // Redirect segment is stored after # in the 404.html URL
+        if (hash && hash.indexOf('#') === 0) {
+          var redirectPath = hash.substring(1);
+          window.history.replaceState(null, null, redirectPath + search);
+        }
+      })();
+    </script>
+  </body>
+</html>
